@@ -64,5 +64,187 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Caveman is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://caveman.so
+Caveman provides a unified platform for building, deploying, and managing AI agents. It offers cloud-based runtimes, sandboxed compute, model selection, and evaluation tools, enabling developers to ship AI agents efficiently across the stack. Backed by Y Combinator and recognized on Hacker News, Caveman integrates open-source skills and supports extensive GitHub resources for rapid agent development and deployment.
+
+**Areas:** AI agents · Platform · SDK · Compute · Sandbox · Open source · Enterprise pricing · Models
+
+## Caveman on APIs.io
+
+Everything profiled for Caveman is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/caveman/](https://apis.io/providers/caveman/)** — or go straight to one of the APIs or properties below.
+
+### APIs (46)
+
+- [Caveman Artifacts API](https://apis.io/apis/caveman/caveman-artifacts-api/) — The Artifacts API from Caveman, for artifacts.
+- [Caveman Audit Logs API](https://apis.io/apis/caveman/caveman-audit-logs-api/) — The Audit Logs API from Caveman, for audit logs.
+- [Caveman Audits API](https://apis.io/apis/caveman/caveman-audits-api/) — The Audits API from Caveman, for audits.
+- [Caveman Auth API](https://apis.io/apis/caveman/caveman-auth-api/) — The Auth API from Caveman, for auth.
+- [Caveman Billing API](https://apis.io/apis/caveman/caveman-billing-api/) — The Billing API from Caveman, for billing.
+- [Caveman Catalog API](https://apis.io/apis/caveman/caveman-catalog-api/) — The Catalog API from Caveman, for catalog.
+- [Caveman Cave Plan API](https://apis.io/apis/caveman/caveman-cave-plan-api/) — The Cave Plan API from Caveman, for cave plan.
+- [Caveman Cloud API](https://apis.io/apis/caveman/caveman-cloud-api/) — The Cloud API from Caveman, for cloud.
+- [Caveman Code API](https://apis.io/apis/caveman/caveman-code-api/) — The Code API from Caveman, for code.
+- [Caveman Compact API](https://apis.io/apis/caveman/caveman-compact-api/) — The Compact API from Caveman, for compact.
+- [Caveman Data Requests API](https://apis.io/apis/caveman/caveman-data-requests-api/) — The Data Requests API from Caveman, for data requests.
+- [Caveman Data Sources API](https://apis.io/apis/caveman/caveman-data-sources-api/) — The Data Sources API from Caveman, for data sources.
+- [Caveman Dev API](https://apis.io/apis/caveman/caveman-dev-api/) — The Dev API from Caveman, for dev.
+- [Caveman Eval Cells API](https://apis.io/apis/caveman/caveman-eval-cells-api/) — The Eval Cells API from Caveman, for eval cells.
+- [Caveman Eval Evidence API](https://apis.io/apis/caveman/caveman-eval-evidence-api/) — The Eval Evidence API from Caveman, for eval evidence.
+- [Caveman Eval Runs API](https://apis.io/apis/caveman/caveman-eval-runs-api/) — The Eval Runs API from Caveman, for eval runs.
+- [Caveman Eval Suites API](https://apis.io/apis/caveman/caveman-eval-suites-api/) — The Eval Suites API from Caveman, for eval suites.
+- [Caveman Experiments API](https://apis.io/apis/caveman/caveman-experiments-api/) — The Experiments API from Caveman, for experiments.
+- [Caveman Exports API](https://apis.io/apis/caveman/caveman-exports-api/) — The Exports API from Caveman, for exports.
+- [Caveman Filters API](https://apis.io/apis/caveman/caveman-filters-api/) — The Filters API from Caveman, for filters.
+- [Caveman Imports API](https://apis.io/apis/caveman/caveman-imports-api/) — The Imports API from Caveman, for imports.
+- [Caveman Inbox API](https://apis.io/apis/caveman/caveman-inbox-api/) — The Inbox API from Caveman, for inbox.
+- [Caveman Jobs API](https://apis.io/apis/caveman/caveman-jobs-api/) — The Jobs API from Caveman, for jobs.
+- [Caveman Join API](https://apis.io/apis/caveman/caveman-join-api/) — The Join API from Caveman, for join.
+- [Caveman Me API](https://apis.io/apis/caveman/caveman-me-api/) — The Me API from Caveman, for me.
+- [Caveman Metering API](https://apis.io/apis/caveman/caveman-metering-api/) — The Metering API from Caveman, for metering.
+- [Caveman OAuth API](https://apis.io/apis/caveman/caveman-oauth-api/) — The Oauth API from Caveman, for oauth.
+- [Caveman Opportunities API](https://apis.io/apis/caveman/caveman-opportunities-api/) — The Opportunities API from Caveman, for opportunities.
+- [Caveman Optimization Proposals API](https://apis.io/apis/caveman/caveman-optimization-proposals-api/) — The Optimization Proposals API from Caveman, for optimization proposals.
+- [Caveman Org API](https://apis.io/apis/caveman/caveman-org-api/) — The Org API from Caveman, for org.
+- [Caveman Orgs API](https://apis.io/apis/caveman/caveman-orgs-api/) — The Orgs API from Caveman, for orgs.
+- [Caveman Practice Evidence API](https://apis.io/apis/caveman/caveman-practice-evidence-api/) — The Practice Evidence API from Caveman, for practice evidence.
+- [Caveman Practice Findings API](https://apis.io/apis/caveman/caveman-practice-findings-api/) — The Practice Findings API from Caveman, for practice findings.
+- [Caveman Projects API](https://apis.io/apis/caveman/caveman-projects-api/) — The Projects API from Caveman, for projects.
+- [Caveman Quality Monitors API](https://apis.io/apis/caveman/caveman-quality-monitors-api/) — The Quality Monitors API from Caveman, for quality monitors.
+- [Caveman Reports API](https://apis.io/apis/caveman/caveman-reports-api/) — The Reports API from Caveman, for reports.
+- [Caveman Route API](https://apis.io/apis/caveman/caveman-route-api/) — The Route API from Caveman, for route.
+- [Caveman Router Learning API](https://apis.io/apis/caveman/caveman-router-learning-api/) — The Router Learning API from Caveman, for router learning.
+- [Caveman Routes API](https://apis.io/apis/caveman/caveman-routes-api/) — The Routes API from Caveman, for routes.
+- [Caveman Runtime API](https://apis.io/apis/caveman/caveman-runtime-api/) — The Runtime API from Caveman, for runtime.
+- [Caveman Scm API](https://apis.io/apis/caveman/caveman-scm-api/) — The Scm API from Caveman, for scm.
+- [Caveman System API](https://apis.io/apis/caveman/caveman-system-api/) — The System API from Caveman, for system.
+- [Caveman Traces API](https://apis.io/apis/caveman/caveman-traces-api/) — The Traces API from Caveman, for traces.
+- [Caveman Trim API](https://apis.io/apis/caveman/caveman-trim-api/) — The Trim API from Caveman, for trim.
+- [Caveman Webhooks API](https://apis.io/apis/caveman/caveman-webhooks-api/) — The Webhooks API from Caveman, for webhooks.
+- [Caveman Workflow Fingerprints API](https://apis.io/apis/caveman/caveman-workflow-fingerprints-api/) — The Workflow Fingerprints API from Caveman, for workflow fingerprints.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Caveman Agentic Access](https://apis.io/agentic-access/caveman/caveman-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CodeBareComputer](https://apis.io/schemas/caveman/caveman-code-bare-computer/)
+- [CodeComputer](https://apis.io/schemas/caveman/caveman-code-computer/)
+- [CodeComputerSnapshot](https://apis.io/schemas/caveman/caveman-code-computer-snapshot/)
+- [ModelCatalog](https://apis.io/schemas/caveman/caveman-model-catalog/)
+- [StandaloneRouteRequest](https://apis.io/schemas/caveman/caveman-standalone-route-request/)
+- [StandaloneRouteResponse](https://apis.io/schemas/caveman/caveman-standalone-route-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Caveman Context](https://apis.io/jsonld/caveman/caveman-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Caveman API Rules](https://apis.io/rules/caveman/caveman-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Caveman Authentication](https://apis.io/security/caveman/caveman-authentication/)
+- [Caveman Domain Security](https://apis.io/security/caveman/caveman-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Caveman Scopes](https://apis.io/scopes/caveman/caveman-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Caveman Plans Pricing](https://apis.io/plans/caveman/caveman-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://caveman.so)
+- [Documentation](https://docs.caveman.so/)
+- [Getting started](https://docs.caveman.so/quickstart)
+- [API reference](https://docs.caveman.so/llms-full.txt)
+- [Pricing](https://caveman.so/pricing)
+- [Sign up](https://app.caveman.so/signup?next=%2Fhome)
+- [Terms of service](https://caveman.so/terms)
+- [Privacy policy](https://caveman.so/privacy)
+- [GitHub](https://github.com/caveman-ai)
+
+## API Evangelist rating
+
+**Kin Score 61.7** — strong · rubric 0.35.0 · scored 2026-12-14
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 72.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 55.1 |
+| Access clarity | 59.1 |
+
+**Agent readiness 60.9** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | yes |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/caveman/](https://apis.io/providers/caveman/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Caveman: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/caveman/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
